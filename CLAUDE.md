@@ -10,7 +10,7 @@ the Synergy Wholesale reseller SOAP API. A service provider, a facade, a config 
 exception.
 
 No API knowledge lives here and none should. Operations, request and response types, the envelope
-rule, credential redaction and the transport all belong to the core package; if a change needs to
+rule, logging and the transport all belong to the core package; if a change needs to
 know what an operation does, it is being made in the wrong repository.
 
 Version 2 is a rewrite for core v2 and shares nothing with 1.x. The 1.x package subclassed the

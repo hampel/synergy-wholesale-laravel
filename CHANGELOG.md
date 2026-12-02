@@ -1,5 +1,14 @@
 # CHANGELOG
 
+## Unreleased
+
+### Changed
+
+* Requires `hampel/synergy-wholesale` `^2.3`, which logs one `debug` line per call with the
+  operation, status and duration, and nothing from the request or the response. Earlier versions
+  logged an `info` line per call and the whole request and response at `debug`, with only
+  credentials and EPP codes redacted.
+
 ## 2.2.0 (2026-11-24)
 
 ### Support

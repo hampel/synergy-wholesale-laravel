@@ -109,11 +109,11 @@ when the call could not be completed, and `MissingCredentials` when the reseller
 not configured. All three implement `Hampel\SynergyWholesale\Exception\SynergyWholesaleException`,
 so one `catch` covers the package.
 
-Every call is logged through the application's default logger — one `info` line per operation, and
-the request and response at `debug` with the API key, EPP auth codes, passwords and SSL private keys
-redacted at every level, including the per-domain entries of a `listDomains` response. Everything
-else is logged in full, including registrant and contact names, email addresses, phone numbers and
-postal addresses.
+Every call is logged through the application's default logger as one `debug` line, with the message
+`Synergy Wholesale API call` and the operation, the status it answered with and its duration in
+milliseconds. A call that could not be completed is logged too, with a null status. Nothing from the
+request or the response is logged, so neither credentials nor registrant details reach the log at
+any level.
 
 ### Caching, retries and other decoration
 
